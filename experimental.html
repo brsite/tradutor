@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CTF36B3D9P"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CTF36B3D9P');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EXPERIMENTAL - Curso de Áudios Automatizados</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .aviso {
+      background: #fff8e1;
+      border: 1px solid #f0c14b;
+      border-left: 5px solid #f0a500;
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin: 16px 0;
+      font-size: 15px;
+      line-height: 1.55;
+      color: #4a3800;
+    }
+    .aviso strong { color: #7a5b00; }
+    .prog-head {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .prog-head img.icone {
+      width: 84px;
+      height: 84px;
+      object-fit: contain;
+    }
+    .prog-head h2 { margin-bottom: 2px; }
+    .prog-head .versao {
+      color: #666;
+      font-size: 14px;
+      margin: 0;
+    }
+    figure.tela {
+      text-align: center;
+      margin: 16px 0;
+    }
+    figure.tela img {
+      max-width: 100%;
+      height: auto;
+      border: 1px solid #d5dce8;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    }
+    figure.tela figcaption {
+      font-size: 13px;
+      color: #68738a;
+      margin-top: 6px;
+    }
+    .downloads {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0 6px 0;
+    }
+    .downloads a {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 6px;
+      color: #fff;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 15px;
+    }
+    .downloads a.exe { background: #34A853; }
+    .downloads a.pdf { background: #EA4335; }
+    .downloads a.python { background: #4285F4; }
+    .downloads a:hover { filter: brightness(1.12); }
+    table.atalhos {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 12px 0 16px 0;
+      font-size: 15px;
+    }
+    table.atalhos th {
+      background: #4285F4;
+      color: #fff;
+      text-align: left;
+      padding: 8px 10px;
+    }
+    table.atalhos td {
+      padding: 7px 10px;
+      border-bottom: 1px solid #dde4ef;
+      vertical-align: top;
+    }
+    table.atalhos tr:nth-child(even) td { background: #f6f9fc; }
+    kbd {
+      background: #eef2f8;
+      border: 1px solid #c9d2e0;
+      border-bottom-width: 2px;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+    section ol { padding-left: 1.5rem; margin-bottom: 1rem; }
+    section ol li { margin-bottom: 0.5rem; }
+    code {
+      background: #eef2f8;
+      border-radius: 4px;
+      padding: 1px 5px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Curso de Áudios Automatizados do Tradutor Competitivo</h1>
+    <p>Aprenda a usar Balabolka, Virtual Audio Cable, Soundpad e scripts para se comunicar sem precisar falar em jogos online!</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Introdução</a></li>
+      <li><a href="balabolka.html">Balabolka</a></li>
+      <li><a href="virtual-audio-cable.html">Virtual Audio Cable</a></li>
+      <li><a href="soundpad.html">Soundpad</a></li>
+      <li><a href="scripts-automacao.html">Scripts de Automação</a></li>
+      <li><a href="experimental.html">EXPERIMENTAL</a></li>
+      <li><a href="videoaula.html">Videoaula</a></li>
+      <li><a href="boas-praticas.html">Boas Práticas</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>🧪 EXPERIMENTAL: os programas do Tradutor</h2>
+      <p>Além dos programas ensinados no resto do curso (Balabolka, Virtual Audio Cable e Soundpad), o Tradutor usa nas lives três programas próprios, criados para a comunidade do canal <a href="https://www.youtube.com/@tradutorcompetitivo" target="_blank">Tradutor Competitivo</a>. Eles foram liberados de graça para todo mundo: <strong>TradutorPad</strong> (soundboard estilo Soundpad), <strong>Tradutalk</strong> (texto para voz estilo Balabolka) e <strong>Tradubar</strong> (a barrinha de digitação que aprende e trabalha junto com o Balabolka ou com o Tradutalk).</p>
+      <p>Esta página é <strong>experimental</strong>: os programas são novos, ainda estão evoluindo e podem mudar nas próximas versões. Use, teste e conte na comunidade o que achou — os relatos de quem usa ajudam a melhorar cada um deles.</p>
+
+      <div class="aviso">
+        <strong>📖 ANTES DE USAR, LEIA A DOCUMENTAÇÃO!</strong> Cada programa tem um <strong>manual completo em PDF</strong> (com capa, sumário e tela do programa), que também vai dentro do zip do programa. É no manual que está o passo a passo de instalação, a configuração do microfone virtual (VB-Cable/VoiceMeeter), os atalhos e a solução dos problemas mais comuns. <strong>Sem ler a documentação, você vai travar na configuração</strong> — leia primeiro, pergunte depois! Os links dos manuais estão em cada programa aqui embaixo.
+      </div>
+
+      <h3>Como instalar (vale para os três)</h3>
+      <ol>
+        <li>Baixe o zip do programa (.exe) nos botões verdes desta página.</li>
+        <li>Extraia o zip numa pasta sua (por exemplo, <code>C:\Programas\TradutorPad</code>). Não precisa instalar Python nem nada: o programa já vem pronto num único <code>.exe</code>.</li>
+        <li>Abra o <code>.exe</code>. Na primeira abertura, o Windows pode mostrar o aviso do SmartScreen (<em>"O Windows protegeu o computador"</em>) — é porque os programas são independentes e sem assinatura digital. Clique em <strong>Mais informações → Executar assim mesmo</strong>.</li>
+        <li>Leia o manual em PDF que veio no zip e siga a configuração do microfone virtual, igual ao que o curso ensina nas páginas de <a href="virtual-audio-cable.html">Virtual Audio Cable</a> e <a href="soundpad.html">Soundpad</a>.</li>
+      </ol>
+      <p>Requisitos: Windows 10 ou 11 (64 bits). Quem programa também pode baixar o <strong>código-fonte em Python</strong> de cada um (botões azuis): rode com o <code>run.bat</code> ou gere o seu próprio <code>.exe</code> com o <code>build_exe.bat</code>.</p>
+
+      <h3>Qual programa serve para você?</h3>
+      <table class="atalhos">
+        <tr><th>Sua situação</th><th>Programa</th></tr>
+        <tr><td>Quer tocar efeitos sonoros e memes com atalho dentro do jogo</td><td><strong>TradutorPad</strong></td></tr>
+        <tr><td>Quer digitar e o computador falar, sem depender do Balabolka</td><td><strong>Tradutalk</strong></td></tr>
+        <tr><td>Já usa o Balabolka original e quer digitar mais rápido no jogo</td><td><strong>Tradubar</strong> + Balabolka</td></tr>
+        <tr><td>Quer a barrinha esperta falando com a voz do Tradutalk</td><td><strong>Tradubar</strong> + <strong>Tradutalk</strong> juntos</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <div class="prog-head">
+        <img class="icone" src="img/experimental-tradutorpad-icone.png" alt="Ícone do TradutorPad">
+        <div>
+          <h2>🎧 TradutorPad</h2>
+          <p class="versao">Versão 2.9.0 · Soundboard estilo Soundpad para Windows</p>
+        </div>
+      </div>
+
+      <p>O <strong>TradutorPad</strong> é um tocador de efeitos sonoros (soundboard) gratuito, no estilo do Soundpad ensinado neste curso: você monta sua lista de sons, organiza em categorias e subcategorias, define atalhos de teclado e dispara os efeitos <strong>sem sair do jogo</strong> — inclusive com o jogo em tela cheia. Com um cabo de áudio virtual gratuito (VB-Cable ou VoiceMeeter, como nas páginas anteriores do curso), os sons saem pelo seu "microfone" no CS2, no Discord, no OBS e em qualquer programa que aceite um microfone.</p>
+
+      <figure class="tela">
+        <img src="img/experimental-tradutorpad.png" alt="Janela principal do TradutorPad">
+        <figcaption>A janela principal do TradutorPad, com categorias à esquerda e a lista de sons com atalhos.</figcaption>
+      </figure>
+
+      <h3>O que ele faz</h3>
+      <ul>
+        <li><strong>Importa sua lista do Soundpad</strong>: se você já usa o Soundpad original, o TradutorPad importa o arquivo <code>.spl</code> com os sons, as categorias e os atalhos já configurados — e pode sincronizar automaticamente com a lista do Soundpad.</li>
+        <li><strong>Atalhos de todo jeito</strong>: atalho por som, código numérico com <kbd>Alt</kbd> + números (numcode, igual ao Soundpad), <kbd>Ctrl</kbd>+<kbd>Alt</kbd> + índice da lista e atalho de som aleatório da categoria.</li>
+        <li><strong>Arraste e solte</strong> arquivos ou pastas inteiras para dentro da janela: pasta vira categoria, subpasta vira subcategoria.</li>
+        <li><strong>Editor de sons</strong> embutido: corte o começo e o fim, fade in/out, inverta o som e salve sem sair do programa.</li>
+        <li><strong>Gravador</strong>: grave o áudio do PC (loopback) ou do microfone e já salve como um som novo da lista.</li>
+        <li><strong>Auto Keys</strong>: aperta sozinho a tecla de falar do jogo (push-to-talk) enquanto o som toca, para você não precisar segurar a tecla.</li>
+        <li><strong>Dois destinos ao mesmo tempo</strong>: o som sai nos seus fones e no microfone virtual, com volumes separados.</li>
+        <li><strong>Normalização de volume</strong> ligada por padrão: todos os sons tocam num volume parecido, sem um estourar e outro sussurrar.</li>
+        <li>Aceita MP3, WAV, MP4, OGG, FLAC, M4A e outros formatos; tem temas claro e escuro, busca rápida e aviso se o Soundpad original estiver aberto ao mesmo tempo (os dois tocando no mesmo atalho causam eco).</li>
+      </ul>
+
+      <h3>Atalhos principais</h3>
+      <table class="atalhos">
+        <tr><th>Tecla</th><th>O que faz</th></tr>
+        <tr><td><kbd>PgDn</kbd></td><td>Para o som que está tocando</td></tr>
+        <tr><td><kbd>Scroll Lock</kbd></td><td>Avança 5 segundos no som</td></tr>
+        <tr><td><kbd>Pause/Break</kbd></td><td>Liga/desliga só os atalhos dos sons (para digitar no chat sem disparar efeito), com aviso por voz nos fones</td></tr>
+        <tr><td><kbd>Alt</kbd> + número</td><td>Toca o som pelo código numérico (numcode)</td></tr>
+      </table>
+      <p>Os demais atalhos especiais (pausar, próximo, anterior, aleatório) você define nas Configurações, do seu jeito. O manual em PDF ensina a configurar o VB-Cable/VoiceMeeter, o CS2, o Discord e o OBS passo a passo.</p>
+
+      <div class="downloads">
+        <a class="exe" href="https://www.mediafire.com/file/bygqie2wns21pdh/TradutorPad-v2.9.0.zip/file" target="_blank">⬇️ Baixar o TradutorPad (.exe)</a>
+        <a class="pdf" href="https://www.mediafire.com/file/rcoin77y29shu7v/Manual-TradutorPad.pdf/file" target="_blank">📖 Manual em PDF (37 páginas)</a>
+        <a class="python" href="https://www.mediafire.com/file/pteblqo0b583e9m/TradutorPad-v2.9.0_python.zip/file" target="_blank">🐍 Código-fonte Python</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="prog-head">
+        <img class="icone" src="img/experimental-tradutalk-icone.png" alt="Ícone do Tradutalk">
+        <div>
+          <h2>🗣️ Tradutalk</h2>
+          <p class="versao">Versão 1.12.0 · Texto para voz focado em jogos e live</p>
+        </div>
+      </div>
+
+      <p>O <strong>Tradutalk</strong> é um programa de texto para voz no estilo do Balabolka ensinado neste curso, mas pensado para jogar: você aperta um atalho, digita a frase numa barrinha rápida por cima do jogo, aperta <kbd>Enter</kbd> e ele fala — nos seus fones e no microfone virtual, para o time ouvir. Se você já conhece o Balabolka, vai se sentir em casa: a janela principal é parecida, com dicionários de pronúncia, frases prontas e leitura ao copiar.</p>
+
+      <figure class="tela">
+        <img src="img/experimental-tradutalk.png" alt="Janela principal do Tradutalk">
+        <figcaption>A janela principal do Tradutalk, no estilo Balabolka, com as abas de vozes e os dicionários.</figcaption>
+      </figure>
+
+      <h3>O que ele faz</h3>
+      <ul>
+        <li><strong>Três motores de voz</strong>: vozes naturais online da Microsoft (Francisca, Antonio e outras), a voz do Google Tradutor e as vozes SAPI 5 do Windows — inclusive as vozes antigas de <strong>32 bits, como a IVONA</strong>, que o Tradutalk encontra automaticamente.</li>
+        <li><strong>Barrinha rápida no jogo</strong> (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd>): digite, aperte <kbd>Enter</kbd> e ele fala. A barrinha tem <strong>sugestão de palavras e corretor com <kbd>Tab</kbd></strong>, igual teclado de celular, e aprende as frases que você mais usa.</li>
+        <li><strong>Ler ao copiar</strong>: ligue o botão "Ler ao copiar" e tudo o que você copiar (<kbd>Ctrl</kbd>+<kbd>C</kbd>) é falado na hora, igual ao Balabolka.</li>
+        <li><strong>Dicionários de pronúncia e correção</strong>: ensine o programa a falar as palavras do seu jeito (com regras simples ou expressões regulares) e <strong>importe seus dicionários do Balabolka</strong> (<code>.bxd</code>, <code>.dic</code>, <code>.rex</code>).</li>
+        <li><strong>Frases prontas</strong> organizadas, com busca, e exportação de frases em WAV para usar como efeito sonoro.</li>
+        <li><strong>Dois destinos ao mesmo tempo</strong> (fones + microfone virtual), com volumes separados, normalização de volume e controle de velocidade, tonalidade e pausa entre frases.</li>
+        <li>Regras para ignorar comentários, links, emojis e marcações na leitura, temas visuais e modo eco opcional.</li>
+      </ul>
+
+      <h3>Atalhos principais</h3>
+      <table class="atalhos">
+        <tr><th>Tecla</th><th>O que faz</th></tr>
+        <tr><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd></td><td>Abre a barrinha rápida para digitar e falar</td></tr>
+        <tr><td><kbd>Enter</kbd> (na barrinha)</td><td>Fala a frase digitada</td></tr>
+        <tr><td><kbd>Tab</kbd> (na barrinha)</td><td>Completa a palavra sugerida ou corrige a digitação</td></tr>
+        <tr><td><kbd>Shift</kbd>+<kbd>Backspace</kbd></td><td>Apaga a última palavra inteira (atalho personalizável nas configurações; <kbd>Ctrl</kbd>+<kbd>Backspace</kbd> também funciona)</td></tr>
+        <tr><td><kbd>Ctrl</kbd>+<kbd>C</kbd> / <kbd>Ctrl</kbd>+<kbd>X</kbd> (na barrinha)</td><td>Copia/recorta a frase e fecha, sem falar</td></tr>
+        <tr><td><kbd>Esc</kbd></td><td>Fecha a barrinha sem falar</td></tr>
+      </table>
+      <p>O manual em PDF ensina a escolher a voz, configurar o microfone virtual, importar dicionários do Balabolka e resolver os problemas mais comuns.</p>
+
+      <div class="downloads">
+        <a class="exe" href="https://www.mediafire.com/file/nucu4c2m5ns3gbr/Tradutalk-v1.12.0.zip/file" target="_blank">⬇️ Baixar o Tradutalk (.exe)</a>
+        <a class="pdf" href="https://www.mediafire.com/file/i0kwbks6mpuqpcm/Manual-Tradutalk.pdf/file" target="_blank">📖 Manual em PDF (32 páginas)</a>
+        <a class="python" href="https://www.mediafire.com/file/8oogu3kbja24nf6/Tradutalk-v1.12.0_python.zip/file" target="_blank">🐍 Código-fonte Python</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="prog-head">
+        <img class="icone" src="img/experimental-tradubar-icone.png" alt="Ícone do Tradubar">
+        <div>
+          <h2>⌨️ Tradubar</h2>
+          <p class="versao">Versão 1.2.0 · A barrinha de digitação que aprende</p>
+        </div>
+      </div>
+
+      <p>O <strong>Tradubar</strong> é para quem já usa o <strong>Balabolka original</strong> (o do resto do curso) e quer digitar mais rápido dentro do jogo. Ele é só uma barrinha flutuante de digitação: você aperta o atalho, digita a frase com ajuda de <strong>sugestões e corretor igual ao teclado do celular</strong>, aperta <kbd>Enter</kbd> e a frase é copiada — aí o Balabolka, com a leitura ao copiar ligada, fala com a voz dele. Ou seja: o Tradubar acelera a sua digitação e quem fala continua sendo o Balabolka que você já configurou.</p>
+
+      <figure class="tela">
+        <img src="img/experimental-tradubar.png" alt="Aba Configurações do Tradubar">
+        <figcaption>A aba Configurações do Tradubar, com o atalho da barra e as opções de sugestão, corretor e aprendizado.</figcaption>
+      </figure>
+
+      <h3>O que ele faz</h3>
+      <ul>
+        <li><strong>Sugestão de palavras com <kbd>Tab</kbd></strong>: enquanto você digita, a barrinha sugere até 3 completações — das frases que você já usou, das suas palavras salvas e de um dicionário com mais de 400 mil palavras em português.</li>
+        <li><strong>Corretor ortográfico com <kbd>Tab</kbd></strong>: errou uma letra? Aperte <kbd>Tab</kbd> e ele corrige a última palavra, já deixando o espaço para a próxima.</li>
+        <li><strong>Aprende com você</strong>: as frases digitadas entram no histórico e nas sugestões; na aba "Meu dicionário" você cadastra suas palavras e gírias do jogo para elas serem sugeridas e nunca marcadas como erro.</li>
+        <li><strong>Sugestões grandes, em negrito e bem escuras</strong>, para ler de relance no meio da partida.</li>
+        <li>Atalho da barra personalizável (padrão <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd>), opção de iniciar minimizado e importação do histórico de frases do Tradutalk.</li>
+        <li>Janela principal com 4 abas: Configurações, Histórico de frases, Termos aprendidos e Meu dicionário.</li>
+      </ul>
+
+      <h3>Atalhos principais</h3>
+      <table class="atalhos">
+        <tr><th>Tecla</th><th>O que faz</th></tr>
+        <tr><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd></td><td>Abre a barrinha (aperte de novo para trazer para a frente)</td></tr>
+        <tr><td><kbd>Enter</kbd></td><td>Copia a frase — o Balabolka lê e fala</td></tr>
+        <tr><td><kbd>Tab</kbd></td><td>Completa a palavra sugerida ou corrige a digitação</td></tr>
+        <tr><td><kbd>Shift</kbd>+<kbd>Backspace</kbd></td><td>Apaga a última palavra inteira (atalho personalizável nas configurações; <kbd>Ctrl</kbd>+<kbd>Backspace</kbd> também funciona)</td></tr>
+        <tr><td><kbd>Ctrl</kbd>+<kbd>C</kbd> / <kbd>Ctrl</kbd>+<kbd>X</kbd></td><td>Copia/recorta a frase e fecha a barrinha</td></tr>
+        <tr><td><kbd>Esc</kbd></td><td>Fecha sem copiar</td></tr>
+      </table>
+      <p>Para funcionar, deixe o Balabolka aberto com a <strong>leitura da área de transferência (ler ao copiar) ligada</strong>, como ensina a página do <a href="balabolka.html">Balabolka</a> neste curso. O manual em PDF do Tradubar mostra essa configuração passo a passo.</p>
+
+      <div class="downloads">
+        <a class="exe" href="https://www.mediafire.com/file/pur8g4rpbyce5gf/Tradubar-v1.2.0.zip/file" target="_blank">⬇️ Baixar o Tradubar (.exe)</a>
+        <a class="pdf" href="https://www.mediafire.com/file/ji1ykbkig4e00om/Manual-Tradubar.pdf/file" target="_blank">📖 Manual em PDF (23 páginas)</a>
+        <a class="python" href="https://www.mediafire.com/file/423numph4qzpidc/Tradubar-v1.2.0_python.zip/file" target="_blank">🐍 Código-fonte Python</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>🔗 Tradutalk + Tradubar juntos</h2>
+      <p>Os dois programas conversam entre si: se o <strong>Tradubar estiver rodando</strong> e você chamar a janela rápida do <strong>Tradutalk</strong>, quem abre é a barrinha do Tradubar, em "Modo Tradutalk". Nesse modo, o <kbd>Enter</kbd> envia a frase direto para o Tradutalk falar — <strong>sem copiar</strong>, para o Balabolka não falar junto e dobrar a voz. O <kbd>Esc</kbd> cancela, e o <kbd>Ctrl</kbd>+<kbd>C</kbd> continua só copiando, para quem quer mandar a frase para o Balabolka.</p>
+      <p>Se o Tradubar não estiver aberto, o Tradutalk abre a barrinha interna dele, que tem as mesmas funções: sugestão e corretor com <kbd>Tab</kbd>, sugestões grandes, apagar palavra inteira com atalho personalizável e <kbd>Ctrl</kbd>+<kbd>C</kbd>/<kbd>Ctrl</kbd>+<kbd>X</kbd> para copiar e fechar. Essa integração pode ser ligada ou desligada nas configurações dos dois programas.</p>
+
+      <div class="aviso">
+        <strong>⚠️ Lembrete final:</strong> baixe os programas só pelos links desta página e do canal, leia a documentação em PDF de cada um antes de usar e teste tudo fora da partida antes de estrear no jogo. Achou um bug ou teve uma ideia? Conte na comunidade do canal com o nome do programa, a versão, o que você fez e, se der, um print.
+      </div>
+
+      <p><strong>Créditos:</strong> TradutorPad, Tradutalk e Tradubar foram criados para a comunidade do canal <a href="https://www.youtube.com/@tradutorcompetitivo" target="_blank">Tradutor Competitivo</a> — CS2 com a voz do Google Tradutor e efeitos sonoros, lives quase todos os dias. Se os programas te ajudarem, passa na live para contar e mostrar como você usa!</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Tradutor Competitivo. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
